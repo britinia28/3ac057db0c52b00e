@@ -1,0 +1,9 @@
+Video URL:
+https://britinia28.github.io/player/?list=https://raw.githubusercontent.com/britinia28/3ac057db0c52b00e/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://britinia28.github.io/player/?list=https://raw.githubusercontent.com/britinia28/3ac057db0c52b00e/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (DVD R1): https://user-images.dizzyhost.tech/subtitles/0e04a921ddd6461b1c598acd8c68f48b.ass
+  - eng (SDH): https://user-images.dizzyhost.tech/subtitles/86797b9f471f06f35ce14aafefa66bd2.ass
